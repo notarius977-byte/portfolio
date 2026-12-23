@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Izzatillo — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Asosiy menyu">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="asosiy-menyu" hidden>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        Menyu
+      </button>
+      <ul id="asosiy-menyu">
+        <li><a href="#bosh-sahifa">Bosh sahifa</a></li>
+        <li><a href="#men-haqimda">Men haqimda</a></li>
+        <li><a href="#loyihalar">Loyihalar</a></li>
+        <li><a href="#boglanish">Bog‘lanish</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="bosh-sahifa" aria-labelledby="ism">
+      <h1 id="ism">Izzatillo</h1>
+      <!-- Kasb uchun vaqtinchalik matn. -->
+      <p>Android ilova dasturchisi</p>
+      <a href="#boglanish">Bog‘lanish</a>
+    </section>
+
+    <section id="men-haqimda" aria-labelledby="haqimda-sarlavha">
+      <h2 id="haqimda-sarlavha">Men haqimda</h2>
+      <p>Men Kotlin va Jetpack Compose yordamida Android ilovalari ustida ishlayman. Bu yerda loyihalarim bilan tanishishingiz mumkin.</p>
+    </section>
+
+    <section id="loyihalar" aria-labelledby="loyihalar-sarlavha">
+      <h2 id="loyihalar-sarlavha">Loyihalar</h2>
+      <article>
+        <h3>Vazifalar</h3>
+        <p>Vazifalarni qo‘shish, bajarilgan deb belgilash va statistikani ko‘rish uchun oflayn Android ilovasi.</p>
+      </article>
+      <article>
+        <h3>Profil ekrani</h3>
+        <p>Jetpack Compose va Material 3 bilan ishlangan, yorug‘ va qorong‘i mavzuli profil maketi.</p>
+      </article>
+      <article>
+        <h3>Vazifalar API</h3>
+        <p>Vazifalarni saqlash va boshqarish uchun Node.js, Express va SQLite asosidagi API.</p>
+      </article>
+    </section>
+
+    <section id="boglanish" aria-labelledby="boglanish-sarlavha">
+      <h2 id="boglanish-sarlavha">Bog‘lanish</h2>
+      <p><a href="https://github.com/notarius977-byte">GitHub: notarius977-byte</a></p>
+      <form id="boglanish-formasi" aria-describedby="forma-izohi" hidden>
+        <p id="forma-izohi">Bu sinov formasi. Xabar yuborilmaydi. Bog‘lanish uchun yuqoridagi GitHub havolasidan foydalaning.</p>
+        <label for="aloqa-ism">Ism</label>
+        <input id="aloqa-ism" name="name" autocomplete="name" required maxlength="100">
+        <label for="aloqa-email">Email</label>
+        <input id="aloqa-email" name="email" type="email" autocomplete="email" required maxlength="254">
+        <label for="aloqa-xabar">Xabar</label>
+        <textarea id="aloqa-xabar" name="message" rows="4" required maxlength="2000"></textarea>
+        <button type="submit">Formani sinash</button>
+        <div id="forma-natijasi" role="status"></div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
